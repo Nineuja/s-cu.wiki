@@ -29,6 +29,13 @@ ici la même mac adress pour REd 1 et R1
 
 # Limitation 
 Il faut trier les infos reçues si on spoof plusieurs personne ?
+
 Je peux spoof dans les deux sens que si je spoof une target précise. 
+
+# Solution
+
+Faire du arp static ?
+Lancer un outil de détection ?
+
  
 
